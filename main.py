@@ -7,7 +7,7 @@ import os
 def main():
     # Write the excuse to /output/entry.txt
     os.umask(0o022)
-    excuse = "Sorry I'm late; my alarm clock and I had a fight."
+    excuse = "Sorry I'm late; my read receipts went on strike."
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
     os.makedirs(output_dir, exist_ok=True)
     output_path = os.path.join(output_dir, "entry.txt")
